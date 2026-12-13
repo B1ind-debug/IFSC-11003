@@ -148,13 +148,20 @@ footer.end{
 
 /* --- Carousel Styles --- */
 
+.container{
+    margin: 40px 60px;
+    width: 80vw;
+    /* Set Max Content Width */
+    max-width:800px;
+}
+
 /* Customize Previous/Next/Dots/Autoplay */
 
 .slick-autoplay-toggle-button,
 .slick-prev .slick-prev-icon, .slick-next .slick-next-icon,
 .slick-dots li button .slick-dot-icon,
 .slick-dots li.slick-active button .slick-dot-icon {
-  color: white;
+  color: #181818;
 }
 
 /* Customize Previous/Next/Dots/Autoplay - Active State */
