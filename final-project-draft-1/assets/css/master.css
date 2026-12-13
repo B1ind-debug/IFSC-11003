@@ -17,6 +17,28 @@ html {
   box-sizing: inherit;
 }
 
+#wrapper{
+  border: 1px solid #cccccc;
+  background-color: #444444;
+  width: 800px;
+  height: 300px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+#ds3-logo{
+  width: 300px;
+  height: 150px;
+  margin: 20px auto;
+  float: left;
+}
+#elden-logo{
+  width: 500px;
+  height: 225px;
+  margin: 20px auto;
+  float: right;
+}
+
 /*--------Utility Styles---------*/
 .content{
   width:80vw;
@@ -24,23 +46,11 @@ html {
   margin:40px auto;
 }
 
-img{
-  max-width: 100%;
+figure img{
+  max-width: 55%;
 }
 
-.img-right{
-  float:right;
-  border:1px solid #cccccc;
-  padding:5px;
-  margin: 10px 0 10px 20px;
-}
-.img-left{
-   float:left;
-  border:1px solid #cccccc;
-  padding:5px;
-  margin: 10px 20px 10px 0;
-}
-.img-center{
+figure img{
   display:block;
   border:1px solid #cccccc;
   padding:5px;
@@ -54,11 +64,16 @@ body {
   margin: 0;
 }
 
+header h1{
+  font-size: 3rem;
+  margin: 20px;
+}
+
 header.game-header {
   background-color:#181818;
   color: #FFFFFF;
   text-align: center;
-  padding: 100px;
+  padding: 100px 100px 25px 100px;
 }
 
 header.game-header a{
@@ -114,7 +129,10 @@ ul.game-list{
   padding: 25px 30px;
 }
 
-
+main.content h2{
+  color: #444444;
+  border-bottom: 1px solid #C8B560;
+}
 
 
 
@@ -126,4 +144,28 @@ footer.end{
   text-align: center;
   color: #fff;
   text-shadow: 1px 1px 2px #000000;
+}
+
+/* --- Carousel Styles --- */
+
+/* Customize Previous/Next/Dots/Autoplay */
+
+.slick-autoplay-toggle-button,
+.slick-prev .slick-prev-icon, .slick-next .slick-next-icon,
+.slick-dots li button .slick-dot-icon,
+.slick-dots li.slick-active button .slick-dot-icon {
+  color: white;
+}
+
+/* Customize Previous/Next/Dots/Autoplay - Active State */
+
+.slick-next:focus .slick-next-icon,
+.slick-next:focus .slick-prev-icon,
+.slick-prev:focus .slick-next-icon,
+.slick-prev:focus .slick-prev-icon,
+.slick-dots li button:focus .slick-dot-icon:before,
+.slick-dots li.slick-active button:focus .slick-dot-icon,
+.slick-autoplay-toggle-button:focus 
+{
+    color:black;
 }
