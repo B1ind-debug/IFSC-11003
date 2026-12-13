@@ -1,0 +1,56 @@
+/* Color Palette */
+/* #000000 /* Black */
+/* #FFFFFF /* White */
+/* #C8B560 /* Gold */
+/* #181818 /* Charcoal */
+/* #222222 /* Dark Gray */
+/* #444444 /* Medium Gray */
+
+
+/* ---------------Box Sizing----------------- */
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/*--------Utility Styles---------*/
+img{
+  max-width: 100%;
+}
+
+.img-right{
+  float:right;
+  border:1px solid #cccccc;
+  padding:5px;
+  margin: 10px 0 10px 20px;
+}
+.img-left{
+   float:left;
+  border:1px solid #cccccc;
+  padding:5px;
+  margin: 10px 20px 10px 0;
+}
+.img-center{
+  display:block;
+  border:1px solid #cccccc;
+  padding:5px;
+  margin:20px auto;
+}
+
+/*--------Global Styles---------*/
+
+body {
+  font-family: Garamond, serif;
+  margin: 0;
+}
+
+header.game-header {
+  background-color:#181818;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 40px;
+}
